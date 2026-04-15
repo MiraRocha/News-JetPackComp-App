@@ -52,3 +52,6 @@ Para mostrar os posts, usamos o `LazyColumn`, que é o equivalente ao antigo `Re
 ## 📖 Endpoints Utilizados
 A API utilizada para este estudo é a [JSONPlaceholder](https://jsonplaceholder.typicode.com/):
 - `GET /posts`: Retorna uma lista de posts.
+
+<img width="462" height="932" alt="Captura de ecrã 2026-04-15 152057" src="https://github.com/user-attachments/assets/3ecd7369-0c57-48b7-a599-76d3d5e30753" />
+
